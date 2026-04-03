@@ -1,1 +1,24 @@
-{\n  \"name\": \"artbridge\",\n  \"version\": \"1.0.0\",\n  \"private\": true,\n  \"dependencies\": {\n    \"react-native\": \"^0.66.0\",\n    \"expo\": \"^44.0.0\",\n    \"typescript\": \"^4.4.4\",\n    \"firebase\": \"^9.4.1\",\n    \"nativewind\": \"^2.0.0\"\n  }\n}
+{
+  "name": "ArtBridge",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "expo": "~44.0.0",
+    "react": "18.0.0",
+    "react-dom": "18.0.0",
+    "react-native": "~0.68.0"
+  },
+  "devDependencies": {
+    "babel-jest": "^27.0.0",
+    "babel-preset-expo": "^9.1.0"
+  },
+  "jest": {
+    "preset": "babel-jest"
+  }
+}
